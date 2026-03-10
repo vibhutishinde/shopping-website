@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+<style>
+ body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.navbar.dark-mode {
+  background-color: #1f1f1f !important;
+}
+
+.nav-link.dark-mode {
+  color: #ffffff !important;
+}
+
+/* Make all icons white in dark mode */
+body.dark-mode i {
+  color: #ffffff !important;
+}
+
+/* Make navbar brand white in dark mode */
+.navbar.dark-mode .navbar-brand,
+.navbar.dark-mode .navbar-brand h2 {
+  color: #ffffff !important;
+}
+
+.navbar {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+body.dark-mode div{
+  color: #000000 !important;
+}
+  </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<!--nav-->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light ">
+  <div class="container-fluid">
+    <a class="navbar-brand ms-5" href="#"><h1>Shopify</h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item me-5 ">
+          <div class="input-group mb-3">
+          <input type="text" class="form-control form-control-lg w-50"
+           placeholder="apple.." aria-label="apple.." aria-describedby="button-addon2" style="border: 2px solid blue;">
+         <button class="btn btn-outline-primary bg-primary text-white" type="button" id="button-addon2"><i class="bi bi-search"></i></button>
+         </div>
+        </li>
+        <li class="nav-item ms-4">
+          <a class="nav-link text-dark" href="products.html"><span style="font-weight: bold; font-size:20px;">Products</span></a>
+        </li>
+        <li class="nav-item ms-4">
+          <a class="nav-link text-dark" href="categories.html"><span style="font-weight: bold;font-size:20px;">Categories</span></a>
+        </li>
+        <li class="nav-item ms-4">
+          <a class="nav-link" href="#"><i class="bi bi-person-fill text-dark" style="font-size:25px;"></i></a>
+        </li>
+
+        <li class="nav-item ms-4">
+         <a class="nav-link">
+         <i class=" position-relative bi bi-cart text-dark" style="font-size:25px;" data-bs-toggle="modal" data-bs-target="#loginModal">
+            <span class="position-absolute top-0 start-100 translate-middle bg-danger badge round-pill rounded-circle">
+                0
+            <span class="visually-hidden">New alerts</span>
+           </span>
+         </i>  
+         </a>   
+
+
+ 
+<!-- Login Modal -->
+  <div class="modal fade " id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md">
+      <div class="modal-content">
+        <!-- Modal Header with Close Button -->
+        <!-- Modal Header -->
+<div class="modal-header position-relative justify-content-center">
+  <!-- Centered group -->
+  <div class="d-flex align-items-center">
+    <!-- Left Icon -->
+    <i class="bi bi-person-circle text-dark me-2" style="font-size: 24px;"></i>
+    
+    <!-- Title -->
+    <h5 class="modal-title mb-0" id="loginModalLabel">Login</h5>
+    
+    <!-- Right Icon -->
+    <i class="bi bi-shield-lock text-dark ms-2" style="font-size: 24px;"></i>
+  </div>
+
+  <!-- Close Button fixed to the right -->
+  <button type="button" class="btn-close position-absolute end-0 me-3" 
+          data-bs-dismiss="modal" aria-label="Close"></button>
+</div>
+        <!-- Modal Body with Login Form -->
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+  <label for="username" class="form-label">Username</label>
+  <div class="input-group">
+    <span class="input-group-text bg-white">
+      <i class="bi bi-person-fill"></i>
+    </span>
+    <input type="text" class="form-control" id="username" placeholder="Enter username" required>
+  </div>
+</div>
+
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="password" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+          </form>
+          <!-- Register Link -->
+          <div class="text-center mt-3">
+            <small>No account? <a href="#">Register</a></small>
+          </div>
+        </div>
+        
+        
+      </div>
+    </div>
+  </div>
+
+        </li>
+
+        <li class="nav-item ms-4">
+        <a class="nav-link" href="#" id="theme-toggle">
+         <i class="bi bi-moon text-dark" style="font-size:25px;"></i>
+        </a>
+        </li>
+
+    
+
+
+
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--nav-->
+
+
+
+<script>
+const toggle = document.getElementById('theme-toggle');
+const icon = toggle.querySelector('i');
+
+function applyDarkMode() {
+  document.body.classList.add('dark-mode');
+  document.querySelector('.navbar').classList.add('dark-mode');
+  document.querySelectorAll('.nav-link').forEach(link => link.classList.add('dark-mode'));
+  icon.classList.replace('bi-moon', 'bi-sun');
+}
+
+function removeDarkMode() {
+  document.body.classList.remove('dark-mode');
+  document.querySelector('.navbar').classList.remove('dark-mode');
+  document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('dark-mode'));
+  icon.classList.replace('bi-sun', 'bi-moon');
+}
+
+// Load saved theme
+if (localStorage.getItem('theme') === 'dark') {
+  applyDarkMode();
+}
+
+toggle.addEventListener('click', function (e) {
+  e.preventDefault();
+  if (document.body.classList.contains('dark-mode')) {
+    removeDarkMode();
+    localStorage.setItem('theme', 'light');
+  } else {
+    applyDarkMode();
+    localStorage.setItem('theme', 'dark');
+  }
+});
+</script>
+
+
+
+
+<div class="row">
+  <div class="col-12">
+    <section class="p-5" style="background-color:rgb(230, 230, 248);">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Column: Text -->
+          <div class="col-12 col-md-6">
+            <p class="text-body fw-bold">Starting At 999dt</p>
+            <h1 class="text-body fw-bold" style="font-size:40px; font-family:Noto Serif, serif;">
+              The best notebook <br> collection 2025
+            </h1>
+            <h6 class="text-body fw-bold" style="font-size:20px; font-family:Noto Serif, serif;">
+              Exclusive offer <span class="text-danger">-50%</span> off this week
+            </h6>
+            <input type="button" class="btn btn-primary p-2 mt-3" value="Grab the opportunity Now"/>
+          </div>
+
+          <!-- Right Column: Optional Image -->
+          <div class="col-12 col-md-6 text-center">
+            <img src="https://shopify-xrh7.onrender.com/hero.png" class="img-fluid" alt="Notebook Collection">
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+
+
+<section class="container my-5">
+  <div class="row d-flex justify-content-between align-items-center">
+    <div class="col-md-3"><div class="p-3 border" style="background-color:rgb(245, 243, 243);">
+      <span><img src="https://www.bing.com/th/id/OIP.O0G3ZFNd1KSX2M7FIq5FIwHaHk?w=217&h=211&c=8&rs=1&qlt=90&r=0&o=6&pid=3.1&rm=2" height="40px"></span>
+      <span class="fw-bold text-center">Free Delivery</span><br>
+      <p class="text-left">Orders from all items</p>
+       </div></div>
+
+
+
+    <div class="col-md-3"><div class="p-3 border" style="background-color:rgb(245, 243, 243);">
+      <span><img src="https://tse3.mm.bing.net/th/id/OIP.ZSINCoHVIMrKpDmNOJ3MlwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" height="40px"></span>
+    <span class="fw-bold text-center">Return and Refund</span><br>
+      <p class="text-left">Money back guarantee</p></div></div>
+
+    <div class="col-md-3"><div class="p-3 border" style="background-color:rgb(245, 243, 243);">
+      <span><img src="https://www.bing.com/th/id/OIP.ci4t70PkDiGzv_sfDqZrsAHaHt?w=193&h=202&c=8&rs=1&qlt=90&r=0&o=6&pid=3.1&rm=2" height="40px"></span>
+    <span class="fw-bold text-right">Member Discount</span><br>
+      <p class="text-left">On order over $99</p></div></div>
+
+
+    <div class="col-md-3"><div class="p-3 border" style="background-color:rgb(245, 243, 243);">
+      <span><img src="https://th.bing.com/th/id/OIP.FNr_dy-Mou6phtyZ3RH6EQHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" height="40px"></span>
+    <span class="fw-bold text-center"> Support 24/7</span><br>
+      <p class="text-left">Contact us 24 hours a day</p></div></div>
+  </div>
+</section>
+
+
+
+
+
+<!--footer-->
+<footer class="footer bg-dark text-white text-center p-4">
+ <p>© Copyright | All Rights Reserved</p>   
+</footer>
+
+
+ <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
